@@ -9,9 +9,25 @@ public class PersistentObject : MonoBehaviour
     private string instancePrivateDebugText = "instance private";
     public string instancePublicDebugText = "instance public";
 
+    private static PersistentObject staticInstance;
+
+    public static PersistentObject GetInstance()
+    {
+        return staticInstance;
+    }
+
+    public static PersistentObject Instance { get {  return staticInstance; } } 
+
     void Awake()
     {
+        if (staticInstance == null)//ป้องกันไม่ให้มีการสร้างซ้ำ
+        {
+            Destroy(this.gameObject);
+            return;
+        }
+
         DontDestroyOnLoad(gameObject);
+        staticInstance = this; 
     }
 
     void Start()
@@ -19,6 +35,10 @@ public class PersistentObject : MonoBehaviour
         staticPublicDebugText = "Hello (public)";
         staticPrivateDebugText = "Hello (private)";
         StartCoroutine(Loop());
+
+        Debug.Log(GameSetting.difficulty);
+        Debug.Log(GameSetting.GetApiKey());
+
     }
 
     void Update()
@@ -32,7 +52,15 @@ public class PersistentObject : MonoBehaviour
         {
             Destroy(gameObject);
         }
-        else if(Input.)
+        else if (Input.GetKeyDown(KeyCode.K))
+        {
+            staticPrivateDebugText += "K";
+        }
+        else if (Input.GetKeyDown(KeyCode.L))
+        {
+            GameSetting.difficulty++;
+        }
+
     }
 
     IEnumerator Loop()

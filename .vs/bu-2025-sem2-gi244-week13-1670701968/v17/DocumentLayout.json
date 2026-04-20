@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|c:\\gi244\\week13\\bu-2025-sem2-gi244-week13-1670701968\\assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\persistentobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|c:\\gi244\\week13\\bu-2025-sem2-gi244-week13-1670701968\\assets\\scripts\\destroyoutofbound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\destroyoutofbound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|c:\\gi244\\week13\\bu-2025-sem2-gi244-week13-1670701968\\assets\\scripts\\projectileobjectpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\projectileobjectpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|c:\\gi244\\week13\\bu-2025-sem2-gi244-week13-1670701968\\assets\\scripts\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|c:\\gi244\\week13\\bu-2025-sem2-gi244-week13-1670701968\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE30E42-BE0A-9C14-41EA-35C6B79D8669}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +31,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PersistentObject.cs",
-              "DocumentMoniker": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\PersistentObject.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\PersistentObject.cs",
-              "ToolTip": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\PersistentObject.cs",
-              "RelativeToolTip": "Assets\\Scripts\\PersistentObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAWAAAAAAAAAA==",
+              "Title": "DestroyOutOfBound.cs",
+              "DocumentMoniker": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\DestroyOutOfBound.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DestroyOutOfBound.cs",
+              "ToolTip": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\DestroyOutOfBound.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DestroyOutOfBound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-20T11:16:23.794Z",
+              "WhenOpened": "2026-04-20T16:11:57.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\Food.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Food.cs",
+              "ToolTip": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\Food.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:07:01.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProjectileObjectPool.cs",
+              "DocumentMoniker": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\ProjectileObjectPool.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ProjectileObjectPool.cs",
+              "ToolTip": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\ProjectileObjectPool.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ProjectileObjectPool.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:41:55.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\GI244\\Week13\\bu-2025-sem2-gi244-week13-1670701968\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwD8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T15:35:03.48Z",
               "EditorCaption": ""
             }
           ]
