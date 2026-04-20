@@ -32,6 +32,7 @@ public class PersistentObject : MonoBehaviour
         {
             Destroy(gameObject);
         }
+        else if(Input.)
     }
 
     IEnumerator Loop()
